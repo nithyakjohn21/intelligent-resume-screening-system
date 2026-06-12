@@ -19,8 +19,3 @@ Python, NLP, Scikit-learn, Streamlit, Pandas
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-## Resume Point
-
-**Intelligentes Bewerber-Matching-System, Python · NLP · Scikit-learn**  
-- KI-gestütztes System entwickelt, das Lebensläufe und Stellenanzeigen analysiert, relevante Fähigkeiten extrahiert und die Übereinstimmung automatisch bewertet.
