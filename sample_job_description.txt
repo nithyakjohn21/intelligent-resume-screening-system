@@ -1,0 +1,8 @@
+Working Student AI / Machine Learning
+
+We are looking for a student with knowledge of Python, Machine Learning, NLP, Data Science, SQL, Pandas, NumPy, Scikit-learn and Git.
+
+Nice to have:
+- Experience with Transformers or Hugging Face
+- Knowledge of Spark or Hadoop
+- Experience with Streamlit dashboards
